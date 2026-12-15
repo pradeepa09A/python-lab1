@@ -1,0 +1,199 @@
+def strlen(str):
+
+
+    counter = 0
+
+
+    while str[counter:]:
+
+
+        counter += 1
+
+
+    return counter
+
+
+
+
+
+
+def strrev(str):
+
+
+    rstr = ""
+
+
+    l = strlen(str)
+
+
+    while l > 0:
+
+
+        rstr = rstr + str[l-1]
+
+
+        l = l - 1
+
+
+    return rstr
+
+
+
+
+
+
+def strcat(st1, st2):
+
+
+    return st1 + st2
+
+
+
+
+
+
+def strcmp(st1, st2):
+
+
+    if st1 == st2:
+
+
+        print(st1 + " and " + st2 + " are same")
+
+
+
+
+    elif st1 > st2:
+
+
+        print(st1 + " comes after " + st2 + " in the Dictionary")
+
+
+
+
+    else:
+
+
+        print(st1 + " comes before " + st2 + " in the Dictionary")
+
+
+
+
+
+
+print("String Functions:")
+
+
+print("1. String Length")
+
+
+print("2. String Reverse")
+
+
+print("3. String Concatenation")
+
+
+print("4. String Comparison")
+
+
+print("5. Exit")
+
+
+
+
+while True:
+
+
+    n = int(input("Enter your Choice: "))
+
+
+
+
+    if n == 1:
+
+
+        str = input("Enter a string: ")
+
+
+        print("Length of the string is:", strlen(str))
+
+
+
+
+    elif n == 2:
+
+
+        str = input("Enter a string: ")
+
+
+        print("Reversed string is:", strrev(str))
+
+
+
+
+    elif n == 3:
+
+
+        str1 = input("Enter the first string: ")
+
+
+        str2 = input("Enter the second string: ")
+
+
+        print("Concatenated string is:", strcat(str1, str2))
+
+
+
+
+    elif n == 4:
+
+
+        str1 = input("Enter the first string: ")
+
+
+        str2 = input("Enter the second string: ")
+
+
+        strcmp(str1, str2)
+
+
+
+
+    elif n == 5:
+
+
+        print("Exited")
+
+
+        break
+
+
+
+
+    Else:
+     - print("Invalid choice")
+
+
+output:
+String Functions:
+1. String Length
+2. String Reverse
+3. String Concatenation
+4. String Comparison
+5. Exit
+Enter your Choice: 1
+Enter a string: welcome
+Length of the string is: 7
+Enter your Choice: 2
+Enter a string: hello world
+Reversed string is: dlrow olleh
+Enter your Choice: 3
+Enter the first string: python
+Enter the second string: programming
+Concatenated string is: pythonprogramming
+Enter your Choice: 4
+Enter the first string: hello
+Enter the second string: world
+hello comes before world in the Dictionary
+Enter your Choice: 5
+Exited
